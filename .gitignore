@@ -1,0 +1,45 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+*.env
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.zip
+*.tar
+*.gz
+
+# Ignore large media (optional)
+*.mp4
+*.avi
+*.mov
+*.wav
+*.mp3
+
+# If you don’t want to upload transcriptions or temporary txt files
+news_transcription.txt
+transcription.txt
+# Datasets (not required in current version)
+Fake.csv
+True.csv
+fake_or_real_news.csv
